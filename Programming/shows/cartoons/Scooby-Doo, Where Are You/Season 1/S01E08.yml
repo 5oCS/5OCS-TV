@@ -1,3 +1,2 @@
 url: "http://10.78.90.51:9191/proxy/vod/episode/fb4f91dc-af1e-46a2-ad1f-cc1b1f94aa5b?m3u_account_id=33&token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2OTI4MTI0LCJpYXQiOjE3OTY5MjYzMjQsImp0aSI6IjdmZWFkMWM5MTllODQwYmJiN2JkM2IyY2Y2YjUyNzEzIiwidXNlcl9pZCI6IjEifQ.vmzkVCGdkbYK1XPMNhYGWceQ8OL-vBnwOugZ9-IWyrQ"
 is_live: false
-ffprobe_args: ["-protocol_whitelist", "file,http,https,tcp,tls,crypto", "-allowed_extensions", "ALL"]
