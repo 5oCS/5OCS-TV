@@ -1,0 +1,535 @@
+# ErsatzTV remote-stream catalog — source of truth for tools/sync_dispatcharr.py
+# Edit series_id/stream_id here; generated YAML lives under Programming/.
+# Do not point an ErsatzTV library at the repo root: this file is not a stream definition.
+version: 1
+
+series:
+  - title: "Family Guy"
+    series_id: 5559
+    dest: "shows/adult-animated/Family Guy"
+    seasons: [8, 9, 10]
+  - title: "King of the Hill"
+    series_id: 14765
+    dest: "shows/adult-animated/King of the Hill"
+    seasons: [1]
+  - title: "Animaniacs"
+    series_id: 14707
+    dest: "shows/cartoons/Animaniacs"
+    seasons: [1]
+  - title: "DuckTales"
+    series_id: 15086
+    dest: "shows/cartoons/DuckTales"
+    seasons: [1]
+  - title: "He-Man and the Masters of the Universe"
+    series_id: 14702
+    dest: "shows/cartoons/He-Man and the Masters of the Universe"
+    seasons: [1]
+  - title: "Phineas and Ferb"
+    series_id: 14694
+    dest: "shows/cartoons/Phineas and Ferb"
+    seasons: [1]
+  - title: "Regular Show"
+    series_id: 6200
+    dest: "shows/cartoons/Regular Show"
+    seasons: [1]
+  - title: "Scooby-Doo, Where Are You?"
+    series_id: 15369
+    dest: "shows/cartoons/Scooby-Doo, Where Are You"
+    seasons: [1]
+  - title: "Space Ghost"
+    series_id: 14052
+    dest: "shows/cartoons/Space Ghost"
+    seasons: [1]
+  - title: "24"
+    series_id: 5962
+    dest: "shows/tv-shows/24"
+    seasons: [1]
+  - title: "30 Rock"
+    series_id: 4784
+    dest: "shows/tv-shows/30 Rock"
+    seasons: [1]
+  - title: "3rd Rock from the Sun"
+    series_id: 6726
+    dest: "shows/tv-shows/3rd Rock from the Sun"
+    seasons: [1]
+  - title: "ALF"
+    series_id: 14457
+    dest: "shows/tv-shows/ALF"
+    seasons: [1]
+  - title: "Angel"
+    series_id: 5935
+    dest: "shows/tv-shows/Angel"
+    seasons: [1]
+  - title: "Big Love"
+    series_id: 13737
+    dest: "shows/tv-shows/Big Love"
+    seasons: [1]
+  - title: "Bones"
+    series_id: 6343
+    dest: "shows/tv-shows/Bones"
+    seasons: [1]
+  - title: "Boy Meets World"
+    series_id: 6053
+    dest: "shows/tv-shows/Boy Meets World"
+    seasons: [1]
+  - title: "Buffy the Vampire Slayer"
+    series_id: 6468
+    dest: "shows/tv-shows/Buffy the Vampire Slayer"
+    seasons: [1]
+  - title: "CSI"
+    series_id: 5989
+    dest: "shows/tv-shows/CSI"
+    seasons: [1]
+  - title: "CSI: Miami"
+    series_id: 14025
+    dest: "shows/tv-shows/CSI Miami"
+    seasons: [1]
+  - title: "CSI: NY"
+    series_id: 5124
+    dest: "shows/tv-shows/CSI NY"
+    seasons: [1]
+  - title: "Charmed"
+    series_id: 5388
+    dest: "shows/tv-shows/Charmed"
+    seasons: [1]
+  - title: "Cheers"
+    series_id: 4986
+    dest: "shows/tv-shows/Cheers"
+    seasons: [1]
+  - title: "Cold Case"
+    series_id: 5696
+    dest: "shows/tv-shows/Cold Case"
+    seasons: [1]
+  - title: "Deadwood"
+    series_id: 14278
+    dest: "shows/tv-shows/Deadwood"
+    seasons: [1]
+  - title: "Designing Women"
+    series_id: 4677
+    dest: "shows/tv-shows/Designing Women"
+    seasons: [1]
+  - title: "Desperate Housewives"
+    series_id: 6566
+    dest: "shows/tv-shows/Desperate Housewives"
+    seasons: [1]
+  - title: "Everybody Loves Raymond"
+    series_id: 5565
+    dest: "shows/tv-shows/Everybody Loves Raymond"
+    seasons: [1]
+  - title: "Family Matters"
+    series_id: 15159
+    dest: "shows/tv-shows/Family Matters"
+    seasons: [1]
+  - title: "Family Ties"
+    series_id: 14451
+    dest: "shows/tv-shows/Family Ties"
+    seasons: [1]
+  - title: "Felicity"
+    series_id: 5885
+    dest: "shows/tv-shows/Felicity"
+    seasons: [1]
+  - title: "Firefly"
+    series_id: 14441
+    dest: "shows/tv-shows/Firefly"
+    seasons: [1]
+  - title: "Frasier"
+    series_id: 5828
+    dest: "shows/tv-shows/Frasier"
+    seasons: [1, 2, 3]
+  - title: "Friday Night Lights"
+    series_id: 6284
+    dest: "shows/tv-shows/Friday Night Lights"
+    seasons: [1]
+  - title: "George Lopez"
+    series_id: 6145
+    dest: "shows/tv-shows/George Lopez"
+    seasons: [1]
+  - title: "Growing Pains"
+    series_id: 14450
+    dest: "shows/tv-shows/Growing Pains"
+    seasons: [1]
+  - title: "Home Improvement"
+    series_id: 6557
+    dest: "shows/tv-shows/Home Improvement"
+    seasons: [1]
+  - title: "Just Shoot Me"
+    series_id: 15321
+    dest: "shows/tv-shows/Just Shoot Me"
+    seasons: [1]
+  - title: "L.A. Law"
+    series_id: 6784
+    dest: "shows/tv-shows/L.A. Law"
+    seasons: [1]
+  - title: "Law & Order"
+    series_id: 5848
+    dest: "shows/tv-shows/Law & Order"
+    seasons: [1]
+  - title: "Law & Order: Criminal Intent"
+    series_id: 5846
+    dest: "shows/tv-shows/Law & Order Criminal Intent"
+    seasons: [1]
+  - title: "Living Single"
+    series_id: 15157
+    dest: "shows/tv-shows/Living Single"
+    seasons: [1]
+  - title: "Malcolm in the Middle"
+    series_id: 15352
+    dest: "shows/tv-shows/Malcolm in the Middle"
+    seasons: [1]
+  - title: "Martin"
+    series_id: 5657
+    dest: "shows/tv-shows/Martin"
+    seasons: [1]
+  - title: "Murphy Brown"
+    series_id: 4460
+    dest: "shows/tv-shows/Murphy Brown"
+    seasons: [1]
+  - title: "My Wife and Kids"
+    series_id: 5610
+    dest: "shows/tv-shows/My Wife and Kids"
+    seasons: [1]
+  - title: "NCIS"
+    series_id: 5467
+    dest: "shows/tv-shows/NCIS"
+    seasons: [1]
+  - title: "NYPD Blue"
+    series_id: 14447
+    dest: "shows/tv-shows/NYPD Blue"
+    seasons: [1]
+  - title: "Night Court"
+    series_id: 4118
+    dest: "shows/tv-shows/Night Court"
+    seasons: [1]
+  - title: "Numb3rs"
+    series_id: 6776
+    dest: "shows/tv-shows/Numb3rs"
+    seasons: [1]
+  - title: "Oz"
+    series_id: 6497
+    dest: "shows/tv-shows/Oz"
+    seasons: [1]
+  - title: "Perfect Strangers"
+    series_id: 6479
+    dest: "shows/tv-shows/Perfect Strangers"
+    seasons: [1]
+  - title: "Quantum Leap"
+    series_id: 6471
+    dest: "shows/tv-shows/Quantum Leap"
+    seasons: [1]
+  - title: "Reba"
+    series_id: 6470
+    dest: "shows/tv-shows/Reba"
+    seasons: [1]
+  - title: "Roseanne"
+    series_id: 6469
+    dest: "shows/tv-shows/Roseanne"
+    seasons: [1]
+  - title: "Rules of Engagement"
+    series_id: 6804
+    dest: "shows/tv-shows/Rules of Engagement"
+    seasons: [1]
+  - title: "Sabrina, the Teenage Witch"
+    series_id: 6119
+    dest: "shows/tv-shows/Sabrina, the Teenage Witch"
+    seasons: [1]
+  - title: "Seinfeld"
+    series_id: 5147
+    dest: "shows/tv-shows/Seinfeld"
+    seasons: [1]
+  - title: "Six Feet Under"
+    series_id: 15039
+    dest: "shows/tv-shows/Six Feet Under"
+    seasons: [1]
+  - title: "Smallville"
+    series_id: 5924
+    dest: "shows/tv-shows/Smallville"
+    seasons: [1]
+  - title: "Step by Step"
+    series_id: 4461
+    dest: "shows/tv-shows/Step by Step"
+    seasons: [1]
+  - title: "That '70s Show"
+    series_id: 5162
+    dest: "shows/tv-shows/That 70s Show"
+    seasons: [1, 2, 3]
+  - title: "The Bernie Mac Show"
+    series_id: 15160
+    dest: "shows/tv-shows/The Bernie Mac Show"
+    seasons: [1]
+  - title: "The Cosby Show"
+    series_id: 4747
+    dest: "shows/tv-shows/The Cosby Show"
+    seasons: [1]
+  - title: "The Golden Girls"
+    series_id: 5498
+    dest: "shows/tv-shows/The Golden Girls"
+    seasons: [1]
+  - title: "The King of Queens"
+    series_id: 6000
+    dest: "shows/tv-shows/The King of Queens"
+    seasons: [1]
+  - title: "Veronica Mars"
+    series_id: 5022
+    dest: "shows/tv-shows/Veronica Mars"
+    seasons: [1]
+  - title: "Who's the Boss?"
+    series_id: 4236
+    dest: "shows/tv-shows/Who's the Boss"
+    seasons: [1]
+  - title: "Will & Grace"
+    series_id: 6060
+    dest: "shows/tv-shows/Will & Grace"
+    seasons: [1]
+
+movies:
+  - title: "Airplane! (1980)"
+    stream_id: 53443
+    container: "mkv"
+    dest: "shows/movies/Airplane!"
+  - title: "A Christmas Carol (1984)"
+    stream_id: 69473
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "A Christmas Story (1983)"
+    stream_id: 57523
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Almost Christmas (2016)"
+    stream_id: 69531
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Arthur Christmas (2011)"
+    stream_id: 69560
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Bad Santa (2003)"
+    stream_id: 69579
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Bad Santa 2 (2016)"
+    stream_id: 69580
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Black Christmas (1974)"
+    stream_id: 69582
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Christmas Eve (1947)"
+    stream_id: 66146
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Christmas With The Kranks (2004)"
+    stream_id: 69684
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Die Hard (1988)"
+    stream_id: 63224
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Die Hard 2 (1990)"
+    stream_id: 63225
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Dr. Seuss' How the Grinch Stole Christmas! (1966)"
+    stream_id: 69713
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Dr. Seuss' The Grinch (2018)"
+    stream_id: 52484
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Elf (2003)"
+    stream_id: 4661
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Ernest Saves Christmas (1988)"
+    stream_id: 69723
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Four Christmases (2008)"
+    stream_id: 69735
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Fred Claus (2007)"
+    stream_id: 4660
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Frosty the Snowman (1969)"
+    stream_id: 69739
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Gremlins (1984)"
+    stream_id: 52812
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Happiest Season (2020)"
+    stream_id: 52816
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Holiday Inn (1942)"
+    stream_id: 62476
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Home Alone (1990)"
+    stream_id: 69756
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Home Alone 2: Lost in New York (1992)"
+    stream_id: 69757
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "How The Grinch Stole Christmas (2000)"
+    stream_id: 53351
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "It's a Wonderful Life (1946)"
+    stream_id: 53476
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Jingle Jangle: A Christmas Journey (2020)"
+    stream_id: 69781
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Just Friends (2005)"
+    stream_id: 69785
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Krampus (2015)"
+    stream_id: 69790
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Love Actually (2003)"
+    stream_id: 52909
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Meet Me in St. Louis (1944)"
+    stream_id: 55608
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Miracle On 34th Street (1947)"
+    stream_id: 69820
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Miracle On 34th Street (1994)"
+    stream_id: 69821
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Mixed Nuts (1994)"
+    stream_id: 68108
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "National Lampoon's Christmas Vacation (1989)"
+    stream_id: 69837
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Rudolph the Red-Nosed Reindeer (1964)"
+    stream_id: 69869
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Santa Claus Conquers The Martians (1964)"
+    stream_id: 69878
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Scrooged (1988)"
+    stream_id: 53050
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Silent Night, Deadly Night (1984)"
+    stream_id: 150288
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Surviving Christmas (2004)"
+    stream_id: 68304
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "The Christmas Chronicles (2018)"
+    stream_id: 69917
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "The Family Stone (2005)"
+    stream_id: 69933
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "The Man Who Invented Christmas (2017)"
+    stream_id: 69949
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "The Muppet Christmas Carol (1992)"
+    stream_id: 69951
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "The Nightmare Before Christmas (1993)"
+    stream_id: 53206
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "The Polar Express (2004)"
+    stream_id: 53423
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "The Santa Clause (1994)"
+    stream_id: 4655
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "The Santa Clause 2 (2002)"
+    stream_id: 4654
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "The Santa Clause 3: The Escape Clause (2006)"
+    stream_id: 4656
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Violent Night (2022)"
+    stream_id: 69982
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "White Christmas (1954)"
+    stream_id: 69990
+    container: "mkv"
+    dest: "shows/movies/Christmas"
+  - title: "Rocky 1 (1976)"
+    stream_id: 53035
+    container: "mkv"
+    dest: "shows/movies/Rocky"
+  - title: "Star Wars (1977)"
+    stream_id: 49632
+    container: "mkv"
+    dest: "shows/movies/Star Wars"
+  - title: "Star Wars: Episode V - The Empire Strikes Back (1980)"
+    stream_id: 49634
+    container: "mkv"
+    dest: "shows/movies/Star Wars"
+  - title: "Star Wars: Return of the Jedi (1983)"
+    stream_id: 53085
+    container: "mkv"
+    dest: "shows/movies/Star Wars"
+  - title: "The Matrix (1999)"
+    stream_id: 12698
+    container: "mkv"
+    dest: "shows/movies/The Matrix"
+
+live:
+  - title: "ABC News/Good Morning America"
+    url: "https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8"
+    dest: "live-tv/ABC News_Good Morning America"
+    is_live: true
+    duration: "01:59:00"
+  - title: "LocalNow"
+    url: "https://localnow-vizio.amagi.tv/playlist.m3u8"
+    dest: "live-tv/LocalNow"
+    is_live: true
+    duration: "00:28:00"
+  - title: "NBC News/Today Show (3rd Hour)"
+    url: "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003"
+    dest: "live-tv/NBC News_Today"
+    is_live: true
+    duration: "00:59:00"
+  - title: "USA Today Morning News"
+    url: "https://usatodaynews-xumo.amagi.tv/playlist.m3u8"
+    dest: "live-tv/USA Today Morning News"
+    is_live: true
+    duration: "00:28:00"
+  - title: "WeatherStation 4000+"
+    url: "http://10.78.90.51:9798/stream/stream.m3u8"
+    dest: "live-tv/WeatherStation 4000+"
+    is_live: true
+    duration: "00:28:00"
