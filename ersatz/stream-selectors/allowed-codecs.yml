@@ -1,0 +1,35 @@
+# ErsatzTV Legacy custom stream selector — prefer allowed audio codecs.
+#
+# Deploy: copy (or symlink) this file into the Legacy config folder:
+#   <config>/scripts/channel-stream-selectors/allowed-codecs.yml
+# Then in the Legacy UI: Channels -> edit channel ->
+#   Stream Selector Mode: Custom, and select this definition.
+# Regenerate/refresh playouts afterwards.
+#
+# Why: Home Alone (1990) carries DTS 5.1 (stream 1) and AC3 5.1 (stream 2).
+# The Default selector ties on channel count and picks DTS first. This
+# selector tries allowed codecs first, so AC3 is selected and can be
+# stream-copied by ErsatzTV Next (normalization.audio.mode: copy).
+#
+# Items are tried in order; audio and subtitle criteria must both match
+# within a single item. `disable_subtitles: true` makes the subtitle side
+# explicit — remove/change it if subtitle selection is wanted instead.
+items:
+  # 1. English AC3/EAC3 (preferred stream-copy codecs)
+  - audio_language: ["en*"]
+    audio_condition: "codec = 'ac3' or codec = 'eac3'"
+    disable_subtitles: true
+  # 2. English AAC
+  - audio_language: ["en*"]
+    audio_condition: "codec = 'aac'"
+    disable_subtitles: true
+  # 3. English MP3
+  - audio_language: ["en*"]
+    audio_condition: "codec = 'mp3'"
+    disable_subtitles: true
+  # 4. English anything else (e.g. DTS — transcoded to AAC by Next)
+  - audio_language: ["en*"]
+    disable_subtitles: true
+  # 5. Catch-all: any language, no subtitles
+  - audio_language: ["*"]
+    disable_subtitles: true
